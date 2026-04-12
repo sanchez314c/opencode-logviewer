@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenCode Chat Log Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>OpenCode Chat Log Viewer</h1>
+            <button id="refresh-btn" title="Refresh data">↻ Refresh</button>
+        </header>
+        
+        <div class="main-content">
+            <nav class="sidebar">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search...">
+                </div>
+                <div class="date-filter">
+                    <label for="date-filter">Filter by date:</label>
+                    <select id="date-filter">
+                        <option value="all">All dates</option>
+                        <!-- Will be populated dynamically -->
+                    </select>
+                </div>
+                <div class="conversation-list" id="conversation-list">
+                    <!-- Will be populated dynamically -->
+                    <div class="loading">Loading conversations...</div>
+                </div>
+            </nav>
+            
+            <main class="content-view">
+                <div id="conversation-view">
+                    <div class="initial-message">
+                        <h2>Welcome to OpenCode Chat Log Viewer</h2>
+                        <p>Select a conversation from the sidebar to view it.</p>
+                    </div>
+                </div>
+            </main>
+        </div>
+        
+        <footer>
+            <p>OpenCode Chat Log Viewer · <span id="current-date"></span></p>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
