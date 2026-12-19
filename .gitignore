@@ -104,3 +104,4 @@ pip-delete-this-directory.txt
 # MCP
 # ============================================
 .serena/cache/
+!.env.example

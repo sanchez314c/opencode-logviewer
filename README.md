@@ -1,3 +1,6 @@
+> **IN PROGRESS. USE AT YOUR OWN RISK.**
+> This project is unfinished and changes without notice.
+
 # OpenCode Log Viewer
 
 A browser-based viewer for OpenCode CLI chat logs. Run it locally, point it at your OpenCode storage, and browse every conversation you've ever had with timestamps, tool calls, and reasoning blocks all in one place.
